@@ -1,2 +1,3 @@
-# core-time-tracker-sqwf
-Automated issue comment bot repository
+# Core Time Tracker Sqwf
+
+Automated issue comment bot repository.
